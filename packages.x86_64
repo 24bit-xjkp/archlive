@@ -91,7 +91,6 @@ flameshot
 # okular, 依赖firefox内建的pdf查看器
 ark
 gwenview
-kate
 plasma-login-manager
 xdg-desktop-portal-kde
 udisks2
@@ -135,7 +134,7 @@ poppler-data
 # --- Python toolchain ---
 python
 python-docs-zh-cn
-python-lsp-server
+pyright
 # --- opencode ---
 opencode
 # --- Required at build time by customize_airootfs.sh ---
@@ -154,3 +153,5 @@ erofs-utils
 ripgrep
 bat
 flclash
+lsd
+winc

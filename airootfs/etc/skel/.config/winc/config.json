@@ -1,0 +1,72 @@
+{
+  "editor": {
+    "font": "Maple Mono NF CN",
+    "size": 14,
+    "fontLigatures": true,
+    "italicComments": false,
+    "autoSave": "afterDelay",
+    "restoreFolder": false,
+    "wordWrap": true,
+    "minimap": true,
+    "inlineDiagnostics": true,
+    "hoverAbove": true,
+    "smoothCaretMovement": "gliding"
+  },
+  "ui": {
+    "size": 14
+  },
+  "tree": {
+    "previewOnClick": true
+  },
+  "update": {
+    "autoCheck": false
+  },
+  "terminal": {
+    "enabled": true
+  },
+  "git": {
+    "enabled": true,
+    "commitHistory": true,
+    "autoFetch": true,
+    "stagingArea": true
+  },
+  "keyboard": {
+    "keymap": "vscode"
+  },
+  "lsp": {
+    "enabled": true,
+    "autoStart": true,
+    "commands": {
+      "c++": {
+        "command": "clangd",
+        "args": [
+          "--compile-commands-dir=.vscode",
+          "-j=16",
+          "--completion-style=detailed",
+          "--header-insertion=never",
+          "--pch-storage=memory",
+          "--background-index",
+          "--header-insertion-decorators",
+          "--all-scopes-completion",
+          "--function-arg-placeholders=true",
+          "--limit-references=0",
+          "--limit-results=0",
+          "--rename-file-limit=0",
+          "--ranking-model=decision_forest",
+          "--malloc-trim"
+        ]
+      }
+    },
+    "servers": {
+      "clangd": {
+        "settings": {}
+      }
+    }
+  },
+  "plugins": {
+    "enabled": false
+  },
+  "theme": "dark",
+  "lightTheme": "vscode-light-modern",
+  "darkTheme": "vscode-dark-modern"
+}

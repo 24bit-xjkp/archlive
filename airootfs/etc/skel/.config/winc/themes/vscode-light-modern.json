@@ -1,0 +1,66 @@
+{
+  // 保存后立即生效；可以删掉不改的颜色，没写的颜色沿用 base
+  "name": "Light Modern",
+  "base": "sky",
+  "dark": false,
+  "tintedTab": true,
+  "colors": {
+    "frame": "#F8F8F8",
+    "card": "#FFFFFF",
+    "popup": "#F8F8F8",
+    "text": "#3B3B3B",
+    "textMuted": "#3B3B3B",
+    "textDim": "#767676",
+    "accent": "#005FB8",
+    "accentFill": "#005FB8",
+    "selection": "#A6D2FF",
+    "error": "#F85149",
+    "warning": "#C27D04",
+    "gutter": {
+      "normal": "#6E7681",
+      "current": "#171184"
+    },
+    "git": {
+      "modified": "#005FB8",
+      "added": "#2EA043",
+      "deleted": "#F85149",
+      "conflict": "#D5441B",
+      "untracked": "#2EA043"
+    },
+    "diff": {
+      "modified": "#005FB8",
+      "added": "#2EA043",
+      // "deleted": "#F85149"
+    },
+    "syntax": {
+      "text": "#3B3B3B",
+      "keyword": "#AF00DB",
+      "type": "#267F99",
+      "string": "#A31515",
+      "number": "#098658",
+      "comment": "#008000",
+      "function": "#795E26",
+      "decorator": "#0000FF",
+      "property": "#001080",
+      "interpolation": "#A31515"
+    },
+    "ansi": {
+      "black": "#000000",
+      "red": "#C7222D",
+      "green": "#067D17",
+      "yellow": "#9E7B0A",
+      "blue": "#1750EB",
+      "magenta": "#871094",
+      "cyan": "#00627A",
+      "white": "#6C707E",
+      "brightBlack": "#5E6066",
+      "brightRed": "#E55765",
+      "brightGreen": "#3E8F48",
+      "brightYellow": "#C27D04",
+      "brightBlue": "#3574F0",
+      "brightMagenta": "#A33EB5",
+      "brightCyan": "#0E8C9E",
+      "brightWhite": "#A8ADBD"
+    }
+  }
+}
