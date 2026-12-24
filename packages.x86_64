@@ -134,7 +134,7 @@ poppler-data
 # --- Python toolchain ---
 python
 python-docs-zh-cn
-pyright
+ty
 # --- opencode ---
 opencode
 # --- Required at build time by customize_airootfs.sh ---
